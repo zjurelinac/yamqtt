@@ -2,5 +2,14 @@
 name = "yamqtt"
 version = "0.1.0"
 edition = "2024"
+license = "Apache 2.0"
+description = "Yet another MQTT library for Rust"
+homepage = "https://jurelinac.com/z/p/yamqtt.html"
+repository = "https://github.com/zjurelinac/yamqtt"
+readme = "README.md"
+keywords = ["mqtt", "iot"]
+categories = ["network-programming"]
 
 [dependencies]
+thiserror = "=2.0.21"
+tokio = { version = "=1.53.1", features = ["full"] }
